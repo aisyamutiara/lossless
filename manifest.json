@@ -14,11 +14,11 @@
     {
       "key": "quality",
       "type": "select",
-      "default": "lossless",
+      "default": "Hi-Ress Lossless",
       "options": [
         {
-          "label": "Lossless (FLAC, up to 24/192)",
-          "value": "lossless"
+          "label": "Hi-Ress Lossless (FLAC, up to 24/192)",
+          "value": "Hi-Ress Lossless"
         },
         {
           "label": "High (FLAC, up to 24/96)",
